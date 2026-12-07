@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.2
+
+- build(deps): bump k8s.io/api from 0.37.2 to 0.37.3
+- build(deps): bump k8s.io/apimachinery from 0.37.2 to 0.37.3
+- build(deps): bump k8s.io/client-go from 0.37.2 to 0.37.3
+- chore(deps): bump extension-kit to v1.13.1
+
 ## v1.1.1
 
 - build(deps): bump github.com/steadybit/extension-kit
