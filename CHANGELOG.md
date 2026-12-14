@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.3
+
+- build(deps): bump alpine from 3.24 to 3.25
+- build(deps): bump github.com/steadybit/extension-kit
+
 ## v1.1.2
 
 - build(deps): bump k8s.io/api from 0.37.2 to 0.37.3
