@@ -6,7 +6,7 @@ require (
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/kelseyhightower/envconfig v1.4.0
 	github.com/rs/zerolog v1.35.1
-	github.com/steadybit/extension-kit v1.13.6
+	github.com/steadybit/extension-kit v1.13.7
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
